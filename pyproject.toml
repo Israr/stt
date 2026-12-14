@@ -1,0 +1,11 @@
+[project]
+name = "parakeet-stt-client"
+version = "0.1.0"
+description = "Command-line client for a Parakeet speech-to-text server"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "requests",
+    "sounddevice",
+]
